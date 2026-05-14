@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="title">
+      <h1>🔐 Password Generator</h1>
+      <p>Create strong and secure passwords instantly</p>
+    </div>
+
+    <div class="password-box">
+      <input type="text" id="password" readonly />
+      <button class="copy-btn" id="copyBtn">Copy</button>
+    </div>
+
+    <div class="option">
+      <label>
+        Password Length
+        <span class="length-value" id="lengthValue">12</span>
+      </label>
+
+      <input type="range" min="4" max="30" value="12" id="lengthSlider">
+    </div>
+
+    <div class="checkbox-group">
+
+      <div class="checkbox-item">
+        <label>Include Uppercase</label>
+        <input type="checkbox" id="uppercase" checked>
+      </div>
+
+      <div class="checkbox-item">
+        <label>Include Lowercase</label>
+        <input type="checkbox" id="lowercase" checked>
+      </div>
+
+      <div class="checkbox-item">
+        <label>Include Numbers</label>
+        <input type="checkbox" id="numbers" checked>
+      </div>
+
+      <div class="checkbox-item">
+        <label>Include Symbols</label>
+        <input type="checkbox" id="symbols">
+      </div>
+
+    </div>
+
+    <button class="generate-btn" id="generateBtn">
+      Generate Password
+    </button>
+
+    <div class="strength">
+      Password Strength:
+      <span id="strengthText">Medium</span>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
